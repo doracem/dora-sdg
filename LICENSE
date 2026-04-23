@@ -1,0 +1,87 @@
+Creative Commons Attribution-NonCommercial 4.0 International
+
+Copyright (c) 2025 Cem Dora Özdemir
+Ege University, Faculty of Economics and Administrative Sciences
+TÜBİTAK 2209/A Funded Research Project
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+does not provide legal services or legal advice. Distribution of
+Creative Commons public licenses does not create a lawyer-client or
+other relationship. Creative Commons makes its licenses and related
+information available on an "as-is" basis. Creative Commons gives no
+warranties regarding its licenses, any material licensed under their
+terms and conditions, or any related information. Creative Commons
+disclaims all liability for damages resulting from their use to the
+fullest extent possible.
+
+                                 License
+
+THE WORK (AS DEFINED BELOW) IS PROVIDED UNDER THE TERMS OF THIS
+CREATIVE COMMONS PUBLIC LICENSE ("CCPL" OR "LICENSE"). THE WORK IS
+PROTECTED BY COPYRIGHT AND/OR OTHER APPLICABLE LAW. ANY USE OF THE
+WORK OTHER THAN AS AUTHORIZED UNDER THIS LICENSE OR COPYRIGHT LAW IS
+PROHIBITED.
+
+BY EXERCISING ANY RIGHTS TO THE WORK PROVIDED HERE, YOU ACCEPT AND
+AGREE TO BE BOUND BY THE TERMS OF THIS LICENSE. TO THE EXTENT THIS
+LICENSE MAY BE CONSIDERED TO BE A CONTRACT, THE LICENSOR GRANTS YOU
+THE RIGHTS CONTAINED HERE IN CONSIDERATION OF YOUR ACCEPTANCE OF SUCH
+TERMS AND CONDITIONS.
+
+-----------------------------------------------------------------------
+
+ATTRIBUTION REQUIREMENT:
+Any use, adaptation, or distribution of this work — in whole or in
+part — must include clear attribution to the original author:
+
+  Cem Dora Özdemir (2025). DORA-SDG: A Computational Framework for
+  SDG Alignment Analysis in Banking Sustainability Reports.
+  Ege University. https://github.com/cemdora/dora-sdg
+
+NON-COMMERCIAL:
+You may not use this work for commercial purposes. Commercial purposes
+include, but are not limited to, selling the software, incorporating
+it into a commercial product, or using it to generate revenue.
+
+SHARE-ALIKE:
+If you remix, transform, or build upon the material, you must
+distribute your contributions under the same license as the original.
+
+NO ADDITIONAL RESTRICTIONS:
+You may not apply legal terms or technological measures that legally
+restrict others from doing anything the license permits.
+
+-----------------------------------------------------------------------
+
+NOTICES:
+You do not have to comply with the license for elements of the
+material in the public domain or where your use is permitted by an
+applicable exception or limitation.
+
+No warranties are given. The license may not give you all of the
+permissions necessary for your intended use. For example, other rights
+such as publicity, privacy, or moral rights may limit how you use
+the material.
+
+-----------------------------------------------------------------------
+
+Full license text available at:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+-----------------------------------------------------------------------
+
+INTELLECTUAL PROPERTY NOTICE:
+
+This repository contains the complete DORA-SDG analytical framework,
+including all source code, methodology design, pipeline architecture,
+and associated documentation. All intellectual property contained
+herein was independently conceived and developed by Cem Dora Özdemir
+as part of TÜBİTAK 2209/A Project No. 2209/A-2024 at Ege University.
+
+The initial commit date of this repository constitutes evidence of
+authorship and priority of invention.
+
+For permissions beyond the scope of this license, contact:
+ozdemircemdora@gmail.com

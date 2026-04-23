@@ -1,0 +1,94 @@
+cff-version: 1.2.0
+
+message: >
+  If you use this software in your research, please cite it using
+  the metadata below. Academic integrity requires proper attribution.
+
+title: >
+  DORA-SDG: A Computational Framework for SDG Alignment Analysis
+  in Banking Sustainability Reports
+
+abstract: >
+  A reproducible, multi-method NLP pipeline for measuring Sustainable
+  Development Goal (SDG) alignment in corporate banking sustainability
+  reports. The framework combines Sentence-BERT semantic similarity
+  (primary method) with TF-IDF vector-space modelling (cross-validation)
+  and bootstrap confidence intervals. Applied to 12 Turkish and French
+  banking institutions over the period 2015–2024, producing 15,679 SDG
+  assignments across 9,290 paragraphs.
+
+authors:
+  - family-names: "Özdemir"
+    given-names: "Cem Dora"
+    email: ozdemircemdora@gmail.com
+    affiliation: >
+      Ege University, Faculty of Economics and Administrative Sciences,
+      İzmir, Türkiye
+    orcid: ""
+
+version: "2.0.0"
+date-released: "2025-01-01"
+
+license: CC-BY-NC-4.0
+
+repository-code: https://github.com/cemdora/dora-sdg
+
+keywords:
+  - sustainable development goals
+  - SDG alignment
+  - banking sustainability
+  - ESG reporting
+  - text mining
+  - natural language processing
+  - sentence transformers
+  - SBERT
+  - TF-IDF
+  - semantic similarity
+  - Turkey
+  - France
+  - comparative analysis
+
+references:
+  - type: article
+    title: >
+      Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks
+    authors:
+      - family-names: Reimers
+        given-names: Nils
+      - family-names: Gurevych
+        given-names: Iryna
+    year: 2019
+    journal: >
+      Proceedings of the 2019 Conference on Empirical Methods in
+      Natural Language Processing
+    doi: 10.18653/v1/D19-1410
+
+  - type: article
+    title: >
+      BERT: Pre-training of Deep Bidirectional Transformers for
+      Language Understanding
+    authors:
+      - family-names: Devlin
+        given-names: Jacob
+      - family-names: Chang
+        given-names: Ming-Wei
+      - family-names: Lee
+        given-names: Kenton
+      - family-names: Toutanova
+        given-names: Kristina
+    year: 2019
+    journal: >
+      Proceedings of NAACL-HLT 2019
+    doi: 10.18653/v1/N19-1423
+
+  - type: data
+    title: Elsevier SDG Query Lexicon (v2025)
+    authors:
+      - name: Elsevier
+    year: 2025
+    url: https://data.mendeley.com/datasets/y2zyy9vwze/1
+    repository: Mendeley Data
+
+funding:
+  - name: TÜBİTAK 2209/A University Students Research Projects Support Programme
+    country: TR
